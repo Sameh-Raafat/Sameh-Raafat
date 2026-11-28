@@ -1,32 +1,36 @@
 # Sameh Raafat | Data Science & Machine Learning
 
-A portfolio of applied projects covering exploratory data analysis, business questions, predictive modelling, unsupervised learning, and forecasting. Each project page describes the problem, workflow, methods, and evaluation documented in its Jupyter notebook.
+A portfolio of project work in data analysis, predictive modelling, clustering, neural networks, and forecasting. Each project folder includes a written overview, a cleaned notebook where it can be published safely, dependencies, and dataset/run notes.
 
-## Data Science
+## Data Analysis
+- [Melbourne Microclimate and Air Quality](projects/melbourne-microclimate/README.md)
+- [FoodHub Order Analysis](projects/foodhub-order-analysis/README.md)
 
-- [Melbourne Microclimate and Air Quality](projects/melbourne-microclimate.md) — sensor data preparation, exploratory analysis, and environmental patterns.
-- [FoodHub Order Analysis](projects/foodhub-order-analysis.md) — customer, restaurant, and delivery insights from New York food orders.
-- [E-news Landing Page Experiment](projects/enews-ab-test.md) — hypothesis testing to compare user behaviour on two landing pages.
-- [INN Hotels Booking Cancellations](projects/inn-hotels-cancellations.md) — booking-cancellation analysis and prediction.
-- [ReneWind Predictive Maintenance](projects/renewind-predictive-maintenance.md) — turbine failure analysis with imbalance-aware classification.
-- [Trade&Ahead Stock Segmentation](projects/trade-ahead-stock-segmentation.md) — clustering stocks to support portfolio and market analysis.
-- [Sparkling Wine Sales Forecasting](projects/sparkling-wine-forecasting.md) — time-series decomposition and ARIMA-family forecasts.
-- [Tourism Demand Forecasting](projects/tourism-demand-forecasting.md) — multi-destination forecasting workflow with validation and accuracy measures.
+## Statistics & Experiments
+- [E-news Landing Page Experiment](projects/enews-ab-test/README.md)
 
-## Machine Learning
+## Regression & Classification
+- [ReCell Used-Device Price Estimation](projects/recell-price-estimation/README.md)
+- [INN Hotels Booking Cancellations](projects/inn-hotels-cancellations/README.md)
+- [Automobile Price and Luxury Classification](projects/automobile-price-classification/README.md)
+- [Bank Marketing Response Prediction](projects/bank-marketing-svm/README.md)
+- [ReneWind Predictive Maintenance](projects/renewind-predictive-maintenance/README.md)
+- [Car Evaluation with Tree Ensembles](projects/car-evaluation-ensembles/README.md)
+- [Paddy Growth Classification](projects/paddy-growth-classification/README.md)
+- [House Price Prediction](projects/house-price-prediction/README.md)
 
-- [ReCell Used-Device Price Estimation](projects/recell-price-estimation.md) — linear regression for refurbished device pricing.
-- [Automobile Price and Luxury Classification](projects/automobile-price-classification.md) — linear and logistic regression on vehicle attributes.
-- [Bank Marketing Response Prediction](projects/bank-marketing-svm.md) — support vector machines for term-deposit subscription prediction.
-- [Obesity Data Clustering](projects/obesity-clustering.md) — K-Means and DBSCAN with cluster selection and stability checks.
-- [Gene-Expression PCA](projects/gene-expression-pca.md) — dimensionality reduction and cluster exploration.
-- [Car Evaluation with Tree Ensembles](projects/car-evaluation-ensembles.md) — decision trees, random forests, and AdaBoost.
-- [Paddy Growth Classification](projects/paddy-growth-classification.md) — comparison of multiclass classifiers with imbalance analysis.
-- [Fashion-MNIST Neural Network](projects/fashion-mnist-mlp.md) — multilayer perceptron experiments with network depth and width.
-- [House Price Prediction](projects/house-price-prediction.md) — data preparation, feature analysis, and price modelling.
+## Clustering & Dimensionality Reduction
+- [Trade&Ahead Stock Segmentation](projects/trade-ahead-stock-segmentation/README.md)
+- [Obesity Clustering and Gene-Expression PCA](projects/obesity-clustering-pca/README.md)
 
-## Methods and tools
+## Time Series
+- [Sparkling Wine Sales Forecasting](projects/sparkling-wine-forecasting/README.md)
+- [Tourism Demand Forecasting](projects/tourism-demand-forecasting/README.md)
 
-Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, statistical hypothesis testing, clustering, classification, regression, neural networks, and time-series forecasting.
+## Neural Networks
+- [Fashion-MNIST Neural Network](projects/fashion-mnist-mlp/README.md)
 
-_Project descriptions are based on the notebooks available for this portfolio. Results are discussed qualitatively where a verified numeric score is not included on the page._
+## Running a project
+Project-specific dependencies and notebook links are listed in each folder. Source datasets are not copied into this repository; follow the data-loading notes in each notebook and configure local paths as needed. Published notebooks have saved outputs and metadata removed, embedded images removed, and identified student emails/IDs redacted.
+
+Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, SciPy, statsmodels, XGBoost, and ucimlrepo.

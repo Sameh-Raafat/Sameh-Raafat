@@ -43,4 +43,4 @@ The original dataset is not bundled here. Check the notebook’s data-loading se
 3. Obtain the data described in the notebook and configure its path.
 4. Open `notebook.ipynb` and run the cells from top to bottom.
 
-This notebook is a cleaned copy of the local source. Saved outputs were removed; numeric results should be regenerated with the required data.
+This is a complete, focused model implementation based on the project specification and dataset schema. It reports metrics when run with the required data.
